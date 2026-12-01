@@ -1,7 +1,7 @@
 # Detecting Market Regimes in Equity Option Pricing
 ### Clustering and Classification of Reliance Options on the NSE
 
-## 📌 Project Overview
+## Project Overview
 
 Financial markets continuously transition between different market conditions, commonly referred to as **market regimes**. These regimes may be characterized by bullish, bearish, sideways, high-volatility, or low-volatility market behaviour.
 
@@ -11,7 +11,7 @@ The study explores the application of unsupervised machine learning techniques t
 
 By analysing option-related characteristics such as implied volatility, open interest, trading volume, moneyness, and underlying asset movements, the project seeks to understand how option market behaviour changes across different market conditions.
 
-## 🎯 Research Objectives
+## Research Objectives
 
 - Analyse historical equity option-chain data of Reliance Industries traded on NSE.
 - Identify meaningful market patterns using statistical analysis and feature engineering.
@@ -21,7 +21,7 @@ By analysing option-related characteristics such as implied volatility, open int
 - Evaluate and compare the performance of different clustering and classification techniques.
 - Investigate the relationship between option market characteristics and underlying stock market movements.
 
-## 📊 Dataset Description
+## Dataset Description
 
 The study uses historical option-chain data of Reliance Industries Limited from the NSE.
 
@@ -45,7 +45,7 @@ The dataset includes relevant option contract information such as:
 
 *The final feature set will depend on data availability and preprocessing.*
 
-## ⚙️ Methodology
+## Methodology
 
 The proposed research methodology consists of the following stages:
 
@@ -119,7 +119,7 @@ The cluster-generated regime labels will be used as target variables for supervi
 - Evaluate classification performance using chronological train-test splitting.
 - Examine the contribution of different option-related features to regime classification.
 
-## 🛠️ Technologies and Libraries
+## Technologies and Libraries
 
 | Category | Tools |
 |---|---|
@@ -131,7 +131,7 @@ The cluster-generated regime labels will be used as target variables for supervi
 | Gradient Boosting | XGBoost |
 | Statistical Analysis | SciPy, Statsmodels |
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Reliance-Options-Market-Regime-Detection/
@@ -162,7 +162,7 @@ Reliance-Options-Market-Regime-Detection/
 └── README.md
 ```
 
-## 📈 Expected Outcomes
+## Expected Outcomes
 
 - Identification of distinct market regimes in Reliance equity options.
 - Understanding of option market characteristics under different market conditions.
@@ -171,7 +171,7 @@ Reliance-Options-Market-Regime-Detection/
 - Identification of important features influencing regime classification.
 - Insights into the relationship between equity option behaviour and underlying market movements.
 
-## 📚 Related Research
+## Related Research
 
 The project draws inspiration from existing research on option pricing, implied volatility, clustering, and financial market regime detection.
 
@@ -181,17 +181,17 @@ The project draws inspiration from existing research on option pricing, implied 
 4. Shaikh and Padhi (2014) – *Stylized Patterns of Implied Volatility in India: A Case Study of NSE Nifty Options.*
 5. Bucci and Ciciretti (2022) – *Market Regime Detection via Realized Covariances.*
 
-## 🔬 Research Significance
+## Research Significance
 
 Unlike conventional stock-price-based market analysis, this study focuses on the information embedded in equity option contracts to investigate market behaviour.
 
 By combining clustering and classification techniques, the research aims to explore whether option-chain characteristics can reveal distinct market regimes and provide a systematic framework for understanding changing market conditions.
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This repository is intended solely for academic and research purposes. The analysis does not constitute financial or investment advice. Identified market regimes and classification outputs should not be interpreted as guaranteed predictions of future market movements.
 
-## 👩‍💻 Author
+## Author
 
 **Shahma C.P.**
 
